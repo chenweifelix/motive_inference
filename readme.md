@@ -32,16 +32,7 @@ The repository is organized by study (S1–S4). Within each study folder, there 
 | ImportName        | DistributionName   | Version                |
 |-------------------|--------------------|------------------------|
 | bertopic          | bertopic           | 0.16.4                 |
-| dotenv            | python-dotenv      | 1.0.1                  |
-| gpt_representation| gpt_representation | Not installed          |
 | math              | math               | builtin (Python 3.12)  |
 | matplotlib        | matplotlib         | 3.9.2                  |
 | numpy             | numpy              | 1.26.4                 |
-| openai            | openai             | 1.82.1                 |
-| os                | os                 | builtin (Python 3.12)  |
 | pandas            | pandas             | 2.2.2                  |
-| pathlib           | pathlib            | builtin (Python 3.12)  |
-| random            | random             | builtin (Python 3.12)  |
-| stdlib_list       | stdlib-list        | 0.11.1                 |
-| sys               | sys                | builtin (Python 3.12)  |
-| umap              | umap-learn         | 0.5.7                  |
