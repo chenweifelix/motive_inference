@@ -1,0 +1,2 @@
+# Track .rds files with Git LFS (Large File Storage)
+*.rds filter=lfs diff=lfs merge=lfs -text
