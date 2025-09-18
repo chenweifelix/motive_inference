@@ -1,0 +1,41 @@
+# Biased Motive Inferences of Online Outrage Undermine Cross-Partisan Dialogue
+
+This repository contains the data and analysis code for the paper "Biased Motive Inferences of Online Outrage Undermine Cross-Partisan Dialogue"
+
+The repository is organized by study (S1–S4). Within each study folder, there are subfolders for each analsysis. Within each analysis folder, there are subfolder for analytic script (in R or Python), and if applicable, folders for data, figure, and output. 
+
+
+# Package dependencies
+
+## R (version 4.4.1)
+      Package    Version
+1   tidyverse      2.0.0
+2       psych      2.5.6
+3       caret      7.0.1
+4        lme4     1.1.37
+5     emmeans     1.11.1
+6     rstatix      0.7.2
+7   hausekeep 0.0.0.9003
+8  parameters     0.26.0
+9    lmerTest      3.1.3
+10   huxtable      5.6.0
+11     ggpubr      0.6.0
+12       brms     2.22.0
+13      waldo      0.6.1
+
+## Python (version 3.12.3)
+            ImportName    DistributionName                Version
+0             bertopic            bertopic                 0.16.4
+1               dotenv       python-dotenv                  1.0.1
+2   gpt_representation  gpt_representation          Not installed
+3                 math                math  builtin (Python 3.12)
+4           matplotlib          matplotlib                  3.9.2
+5                numpy               numpy                 1.26.4
+6               openai              openai                 1.82.1
+7                   os                  os  builtin (Python 3.12)
+8               pandas              pandas                  2.2.2
+9              pathlib             pathlib  builtin (Python 3.12)
+10              random              random  builtin (Python 3.12)
+11         stdlib_list         stdlib-list                 0.11.1
+12                 sys                 sys  builtin (Python 3.12)
+13                umap          umap-learn                  0.5.7

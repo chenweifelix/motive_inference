@@ -1,0 +1,1 @@
+For `gpt_representation.py` to work, one needs to have access to OpenAI's API. Please set up your OpenAI API key and replace your own key in the script. Otherwiese you can directly load the fitted model from the `out` folder.

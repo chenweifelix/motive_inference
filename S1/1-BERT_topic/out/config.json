@@ -1,0 +1,22 @@
+{
+  "calculate_probabilities": true,
+  "language": null,
+  "low_memory": false,
+  "min_topic_size": 20,
+  "n_gram_range": [
+    1,
+    1
+  ],
+  "nr_topics": null,
+  "seed_topic_list": null,
+  "top_n_words": 10,
+  "verbose": true,
+  "zeroshot_min_similarity": 0.8,
+  "zeroshot_topic_list": [
+    "feel more pleasant, feel less unpleasant, cope with feelings, vent, complain, let off steam, seek validations, share emotional burden, look for comfort from others, show strong emotions",
+    "make others feel less pleasant, make others feel more unpleasant, provoke anger, provoke guilt, provoke shame, create disturbance",
+    "gain reputational rewards, gain attention, get likes, get shares, get status, be perceived as a good person, be perceived as a valuable member of their community, signal identity, signal superiority",
+    "raise awareness, educate others, inform others, sway opinions, change minds, persuade others, mobilize actions, call for a change, organize a movement"
+  ],
+  "embedding_model": "thenlper/gte-large"
+}
