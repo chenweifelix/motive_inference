@@ -2,5 +2,5 @@ test_equal.R
 .env
 R_package.R
 Python_package.py
-./S1/1-BERT_topic/data/df_topic_model.csv
+**/df_topic_model.csv
 **/__pycache__/
