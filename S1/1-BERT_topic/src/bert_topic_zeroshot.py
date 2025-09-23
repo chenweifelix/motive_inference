@@ -2,7 +2,6 @@
 # Yet, below we still provide the code used to fit our BERTopic model. 
 # We also provided to code to read in pre-fitted model and extract topic information.
 
-import pandas as pd
 from bertopic import BERTopic
 
 # Read in pre-fitted model 
@@ -10,6 +9,11 @@ model_out_path = "S1/1-BERT_topic/out"
 topic_model = BERTopic.load(model_out_path) # Load pre-fitted model
 df_topic = topic_model.get_topic_info()
 print(df_topic) # Representative documents (raw text) are only available after fitting the model, they were not saved as part of the model file 
+n_doc_classifed = df_topic.Count[1:].sum()
+n_doc = df_topic.Count.sum()
+print(f"Number of documents classified into topics: {n_doc_classifed} out of {n_doc} total documents")
+print(f"Proportion of documents classified into topics: {n_doc_classifed/n_doc:.2%}")
+
 
 ### BELOW CAN'T BE RUN WITHOUT RAW TEXT DATA ###
 # # Code for fitting the model -----

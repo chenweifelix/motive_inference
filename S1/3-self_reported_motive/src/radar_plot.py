@@ -88,3 +88,6 @@ plt.savefig("S1/3-self_reported_motive/fig/radar_plot_self.pdf", format='pdf', b
 
 # Show the graph
 # plt.show()
+
+# Save for bar plot 
+df_melt.loc[[2,3], ].to_csv("S1/3-self_reported_motive/out/df_self_for_bar.csv", index=False)

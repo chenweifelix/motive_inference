@@ -89,3 +89,6 @@ plt.savefig("S2/1-self_reported_motive/fig/radar_plot_self.pdf", format='pdf', b
 
 # Show the graph
 # plt.show()
+
+# Save the data used for the plot
+df_melt.to_csv("S2/1-self_reported_motive/out/df_self_reported_motive.csv", index=False)

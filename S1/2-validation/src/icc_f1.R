@@ -66,9 +66,20 @@ prec_recall_self_behav = confusionMatrix(as.factor(df_self[[7]]), as.factor(df_s
 # Overall desc ----
 
 ## ICC
-ls() %>% str_subset("icc") %>% map(~get(.x)) %>% map(~.$ICC) %>% unlist() %>% mean() %>% round(3)
-ls() %>% str_subset("icc") %>% map(~get(.x)) %>% map(~.$ICC) %>% unlist() %>% sd() %>% round(3)
+cat(
+    paste0(
+        "\nMean ICC: ", 
+        ls() %>% str_subset("icc") %>% map(~get(.x)) %>% map(~.$ICC) %>% unlist() %>% mean() %>% round(3),
+        ", SD ICC: ",
+        ls() %>% str_subset("icc") %>% map(~get(.x)) %>% map(~.$ICC) %>% unlist() %>% sd() %>% round(3), 
+        "; \n"
+        ))
 
 ## F1 
-ls() %>% str_subset("prec") %>% map(~get(.x)) %>% map(~.x$byClass["F1"]) %>% unlist() %>% mean(na.rm=TRUE) %>% round(3)
-ls() %>% str_subset("prec") %>% map(~get(.x)) %>% map(~.x$byClass["F1"]) %>% unlist() %>% sd(na.rm=TRUE) %>% round(3)
+cat(
+    paste0(
+        "Mean F1: ", 
+         ls() %>% str_subset("prec") %>% map(~get(.x)) %>% map(~.x$byClass["F1"]) %>% unlist() %>% mean(na.rm=TRUE) %>% round(3), 
+         ", SD F1: ", 
+         ls() %>% str_subset("prec") %>% map(~get(.x)) %>% map(~.x$byClass["F1"]) %>% unlist() %>% sd(na.rm=TRUE) %>% round(3))
+         )
