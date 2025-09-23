@@ -4,6 +4,7 @@ This repository contains the data and analysis code for the paper "Biased Motive
 
 The repository is organized by study (S1–S4). Within each study folder, there are subfolders for each analsysis. Within each analysis folder, there are subfolder for analytic script (in R or Python), and if applicable, folders for data, figure, and output. 
 
+The folder `avg_bar_plot` contains code to generate the bar plot that compares the partisan motive inferneces with expressor's self-reported motives acorss studies.
 
 # Package dependencies
 
