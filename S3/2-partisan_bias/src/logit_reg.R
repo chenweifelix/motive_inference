@@ -18,6 +18,7 @@ mod_c_hedonic = glmer(contra_hedonic ~ cond + (1 | p_id) + (1 | c_id),
                        data = df,
                        family = binomial,
                        control = glmerControl(optimizer = "bobyqa"))
+write_rds(mod_c_hedonic, "S3/2-partisan_bias/out/mod/mod_c_hedonic.rds")
 mod_sum_c_hedonic = summary(mod_c_hedonic)
 
 mod_repu = glmer(reputational ~ cond + (1 | p_id) + (1 | c_id),
@@ -30,6 +31,7 @@ mod_behav = glmer(behavioral ~ cond + (1 | p_id) + (1 | c_id),
                   data = df,
                   family = binomial,
                   control = glmerControl(optimizer = "bobyqa"))
+write_rds(mod_behav, "S3/2-partisan_bias/out/mod/mod_behav.rds")
 mod_sum_behav = summary(mod_behav)
 
 

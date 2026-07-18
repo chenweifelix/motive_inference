@@ -18,7 +18,7 @@ ml_logit_c_hedonic = glmer(contra_hedonic ~ cond + (1 | id),
                 data = df, 
                 family = binomial, 
                 control = glmerControl(optimizer = "bobyqa"))
-
+write_rds(ml_logit_c_hedonic, "S2/2-partisan_bias/out/mod/ml_logit_c_hedonic.rds")
 mod_ml_logit_c_hedonic = summary(ml_logit_c_hedonic)
 
 # Reputational 
@@ -34,7 +34,7 @@ ml_logit_behav = glmer(behavioral ~ cond + (1 | id),
                 data = df, 
                 family = binomial, 
                 control = glmerControl(optimizer = "bobyqa"))
-
+write_rds(ml_logit_behav, "S2/2-partisan_bias/out/mod/ml_logit_behav.rds")
 mod_ml_logit_behav =  summary(ml_logit_behav)
 
 # Adjut p 

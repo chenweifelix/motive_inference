@@ -6,3 +6,4 @@ S1/1-BERT_topic/data/df_topic_model.csv
 **/__pycache__/
 temp/
 **.docx
+z_avg_bar_plot/
