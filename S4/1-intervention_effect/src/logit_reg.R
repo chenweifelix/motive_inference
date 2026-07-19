@@ -16,6 +16,7 @@ mod_c_hedonic = glmer(contra_hedonic ~ cond * group + (1 | p_id) + (1|c_id),
                        data = df,
                        family = binomial,
                        control = glmerControl(optimizer = "bobyqa"))
+write_rds(mod_c_hedonic, "S4/1-intervention_effect/out/mod/mod_c_hedonic.rds")
 mod_sum_c_hedonic = summary(mod_c_hedonic)
 confint(mod_c_hedonic, method = "Wald") %>% round(2)
 mod_sum_c_hedonic$coefficients %>% exp() %>% (function(x) x[,1]) # Extracting the odds ratio 
@@ -25,6 +26,7 @@ mod_behav = glmer(behavioral ~ cond * group + (1 | p_id) + (1|c_id),
                   data = df ,
                   family = binomial,
                   control = glmerControl(optimizer = "bobyqa"))
+write_rds(mod_behav, "S4/1-intervention_effect/out/mod/mod_behav.rds")
 mod_sum_behav = summary(mod_behav)
 confint(mod_behav, method = "Wald") %>% round(2)
 mod_sum_behav$coefficients %>% exp() %>% (function(x) x[,1]) # Extracting the odds ratio 
