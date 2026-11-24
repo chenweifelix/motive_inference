@@ -25,6 +25,7 @@ The folder `meta_pooled_effect` contains code to generate the forest plot that p
 | ggpubr      | 0.6.0     |
 | brms        | 2.22.0    |
 | waldo       | 0.6.1     |
+| writexl     | 1.5.4     |
 
 ---
 

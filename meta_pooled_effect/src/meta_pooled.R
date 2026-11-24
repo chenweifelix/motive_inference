@@ -119,7 +119,13 @@ df_forest = bind_rows(df_meta, df_pooled) %>%
   mutate(
     label = str_c(study, " \nOR = ", round(OR, 2), " [", round(OR_low, 2), ", ", round(OR_high, 2), "]")
   ) %>% 
-  mutate(label = str_replace(label, "0.4", "0.40")) 
+  mutate(
+  label = sprintf(
+    "%s \nOR = %.2f [%.2f, %.2f]",
+    study, OR, OR_low, OR_high
+  ))
+
+df_forest %>% write_csv("meta_pooled_effect/fig/pooled_effect_data.csv")
 
 df_forest_ch = df_forest %>% filter(outcome == "Contra-hedonic")
 label_map_ch = setNames(df_forest_ch$label, df_forest_ch$study)

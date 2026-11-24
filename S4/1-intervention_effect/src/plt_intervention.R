@@ -177,8 +177,14 @@ plt_bar_s4_point_overlaid =
         legend.text = element_text(size = legend_text_size)) +
   scale_fill_manual(values = custom_colors) + 
   scale_color_manual(values = custom_colors) +
-  # scale_x_discrete(position = "top") +
   scale_y_continuous(n.breaks = 9, limits = c(0, 1),
                      labels = function(x) (round(x, round_to + 2) * 100) %>% str_c(., "%"))
 plt_bar_s4_point_overlaid
 ggsave(plt_bar_s4_point_overlaid, filename = "S4/1-intervention_effect/fig/plt_bar_percent.jpeg", width = 20, height = 10, dpi = 300)
+writexl::write_xlsx(
+  list(
+    "model_estimates" = df_combined_s4,
+    "model_predictions" = df_fitted_s4, 
+    "reference_lines" = df_segments
+  ), 
+  path = "S4/1-intervention_effect/fig/fig_source_data.xlsx")
