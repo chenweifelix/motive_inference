@@ -1,6 +1,6 @@
-# Biased Motive Inferences of Online Outrage Undermine Cross-Partisan Dialogue
+# Motive inferences of online outrage are biased by partisanship and associated with willingness to have cross-partisan conversations
 
-This repository contains the data and analysis code for the paper "Biased Motive Inferences of Online Outrage Undermine Cross-Partisan Dialogue"
+This repository contains the data and analysis code for the paper "Motive inferences of online outrage are biased by partisanship and associated with willingness to have cross-partisan conversations" by [Chen-Wei Yu](https://chenweifelix.github.io/) and [William Brady](https://williamjbrady.com/).
 
 The repository is organized by study (S1–S4). Within each study folder, there are subfolders for each analsysis. Within each analysis folder, there are subfolder for analytic script (in R or Python), and if applicable, folders for data, figure, and output. 
 
