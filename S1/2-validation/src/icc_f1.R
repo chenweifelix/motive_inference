@@ -53,7 +53,7 @@ df_self = read_csv("S1/2-validation/data/self/df_self_codes.csv")
 icc_self_hedonic = ICC(df_self %>% select(1, 2))$results[2, ]
 icc_self_c_hedonic = ICC(df_self %>% select(3, 4))$results[2, ]
 icc_self_repu = ICC(df_self %>% select(5, 6))$results[2, ]
-icc_self_behav = ICC(df_self %>% select(7, 8))$results
+icc_self_behav = ICC(df_self %>% select(7, 8))$results[2, ]
 
 
 ## F1 between coder 1 and model

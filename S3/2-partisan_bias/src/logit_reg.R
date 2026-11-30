@@ -75,12 +75,12 @@ glmer(contra_hedonic ~
        (1 | p_id) + (1 | c_id),
       data = df,
       family = binomial,
-      control = glmerControl(optimizer = "bobyqa")) %>%
+      control = glmerControl(optimizer = "bobyqa")) %>% 
   summary -> mod_ml_logit_c_hedonic_cov_all
 
 glmer(reputational ~ 
-      cond + age + sm_use_poli + 
-      party_id + gender + aut_contra_hedonic + 
+      party_id + age + gender + sm_use_poli + 
+      aut_reputational + cond + 
       (1 | p_id) + (1 | c_id),
       data = df,
       family = binomial,
@@ -88,12 +88,13 @@ glmer(reputational ~
   summary -> mod_ml_logic_reputational_cov_all
 
 glmer(behavioral ~ 
-      cond + age + sm_use_poli + 
-      party_id + gender + aut_contra_hedonic + 
+      gender + age + sm_use_poli +
+      aut_behavioral + 
+      party_id + cond + 
       (1 | p_id) + (1 | c_id),
       data = df,
       family = binomial,
-      control = glmerControl(optimizer = "bobyqa")) %>%
+      control = glmerControl(optimizer = "bobyqa")) %>% 
   summary -> mod_ml_logit_behav_cov_all
 
 adj_p_vals = 
